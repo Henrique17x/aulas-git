@@ -61,3 +61,14 @@ git pull
 ```
 git clone <link>
 ```
+# Listar branches
+```
+git branch
+```
+# Criar Branches
+```
+git branch <nome da branch>
+```
+# Trocar de branche
+```
+git checkout <nome da branch>
